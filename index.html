@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imobiliária Caxias, três opções de layout</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Figtree;src:url(fontes/figtree.woff2) format("woff2");font-weight:300 900}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#212429;font:400 18px/1.6 Figtree,"Segoe UI",Arial,sans-serif}
+main{max-width:1320px;margin:auto;padding:clamp(28px,5vw,72px) max(4vw,18px)}
+h1,h2,p,ul{margin:0;padding:0}h1,h2{line-height:1.12;letter-spacing:-.015em;font-weight:600;text-wrap:balance}
+h1{font-size:clamp(30px,4vw,48px);max-width:16em}h2{font-size:clamp(26px,2.600vw,34px)}
+.intro{margin-top:14px;max-width:38em;color:#5b6068}
+section{display:grid;grid-template-columns:minmax(0,1.850fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:clamp(44px,6vw,88px)}
+.telas{position:relative;display:block;padding:0 7% 5% 0}
+.telas img{display:block;width:100%;border:1px solid #cfd2d6;border-radius:8px}
+.telas img+img{position:absolute;right:0;bottom:0;width:19%;border:4px solid #212429;border-radius:14px}
+section p{margin-top:10px}ul{list-style:none;margin-top:14px}li{padding:9px 0;border-top:1px solid #e1e3e6}
+.bt{display:inline-flex;align-items:center;min-height:50px;margin-top:20px;padding:0 26px;background:#212429;color:#fff;border-radius:8px;font-weight:600;text-decoration:none}
+.bt:hover{background:#a3141c}:focus-visible{outline:3px solid #a3141c;outline-offset:3px}
+.rola{overflow-x:auto;margin-top:clamp(44px,6vw,88px)}
+table{width:100%;min-width:620px;border-collapse:collapse}th,td{padding:14px 16px 14px 0;border-bottom:1px solid #e1e3e6;text-align:left;vertical-align:top}th{font-weight:600}
+@media(max-width:860px){section{grid-template-columns:minmax(0,1fr);gap:20px}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Três opções de layout para a Imobiliária Caxias</h1>
+  <p class="intro">As três têm os mesmos imóveis e as mesmas funções, com contato direto no WhatsApp. O que muda é o visual e o jeito de procurar. Dentro de cada uma, a barra do topo troca de opção sem sair da tela em que você está.</p>
+
+  <section>
+    <a class="telas" href="opcao-a.html"><img src="previas/a-pc.jpg" alt="Opção A no computador"><img src="previas/a-cel.jpg" alt="Opção A no celular"></a>
+    <div><h2>Opção A: Clássica</h2><p>Branca, com letra clássica e bastante respiro. Parece uma revista de imóveis.</p>
+      <ul><li>Busca em uma linha, logo na abertura</li><li>Fotos de tamanhos variados nos destaques</li><li>Vermelho da marca só nos detalhes</li></ul><a class="bt" href="opcao-a.html">Abrir opção A</a></div>
+  </section>
+  <section>
+    <a class="telas" href="opcao-b.html"><img src="previas/b-pc.jpg" alt="Opção B no computador"><img src="previas/b-cel.jpg" alt="Opção B no celular"></a>
+    <div><h2>Opção B: Vinho</h2><p>Painel cor de vinho na lateral e fotos grandes. É a de personalidade mais forte.</p>
+      <ul><li>Busca sempre à vista no computador, em qualquer página</li><li>Bairro e preço escritos sobre a foto</li><li>Cor que lembra a Serra e conversa com a marca</li></ul><a class="bt" href="opcao-b.html">Abrir opção B</a></div>
+  </section>
+  <section>
+    <a class="telas" href="opcao-c.html"><img src="previas/c-pc.jpg" alt="Opção C no computador"><img src="previas/c-cel.jpg" alt="Opção C no celular"></a>
+    <div><h2>Opção C: Prática</h2><p>Funciona como os aplicativos de busca que as pessoas já usam. Abre direto nos imóveis.</p>
+      <ul><li>Busca fixa no topo do computador e atalhos por tipo de imóvel</li><li>Mais imóveis na primeira tela</li><li>Preço em primeiro lugar em cada anúncio</li></ul><a class="bt" href="opcao-c.html">Abrir opção C</a></div>
+  </section>
+
+  <div class="rola"><table>
+    <thead><tr><th></th><th>A: Clássica</th><th>B: Vinho</th><th>C: Prática</th></tr></thead>
+    <tbody>
+      <tr><th>Passa a ideia de</th><td>Tradição e confiança</td><td>Sofisticação</td><td>Agilidade</td></tr>
+      <tr><th>Onde fica a busca no computador</th><td>No meio da abertura</td><td>No painel lateral, sempre visível</td><td>No topo, sempre visível</td></tr>
+      <tr><th>Imóveis na primeira tela do computador</th><td>1</td><td>2</td><td>4</td></tr>
+      <tr><th>Depende de fotos boas</th><td>Médio</td><td>Muito</td><td>Pouco</td></tr>
+    </tbody>
+  </table></div>
+</main>
+</body>
+</html>

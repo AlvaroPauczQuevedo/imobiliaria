@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Imobiliária Caxias | Imóveis à venda e para alugar em Caxias do Sul</title>
+<meta name="description" content="Apartamentos, casas, terrenos e salas comerciais em Caxias do Sul. Fale direto no WhatsApp, agende a visita e simule o financiamento pela Caixa.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#b5161e">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<svg width="0" height="0" class="defs" aria-hidden="true">
+  <symbol id="marca" viewBox="0 0 64 60"><path d="M7 51V29L27 10l20 19v22M7 51h33v6h15V26L41 13l-7 5M20 16V5h11v8" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="miter"/><path d="M20 30h6v6h-6zM28.500 30h6v6h-6zM20 38.500h6v6h-6zM28.500 38.500h6v6h-6z" fill="currentColor"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M12 2.500A9.400 9.400 0 0 0 3.900 16.700L2.600 21.400l4.800-1.300A9.400 9.400 0 1 0 12 2.500Zm0 1.700a7.700 7.700 0 1 1-4.200 14.200l-.4-.2-2.300.6.600-2.200-.2-.4A7.700 7.700 0 0 1 12 4.200Zm-3.200 3.400c-.2 0-.5.1-.7.300-.8.8-1.100 1.900-.6 3.200.9 2.300 3.200 4.600 5.700 5.500 1.400.5 2.600.300 3.300-.6.300-.4.500-1.100.4-1.500 0-.2-.2-.3-.4-.4l-1.800-.9c-.3-.1-.5 0-.6.100l-.7.900c-.1.200-.3.200-.5.100-1.300-.5-2.500-1.600-3.200-2.900-.1-.2 0-.4.100-.5l.5-.6c.1-.2.200-.3.100-.5l-.8-1.900c-.1-.3-.4-.3-.8-.3Z" fill="currentColor"/></symbol>
+  <symbol id="i-cor" viewBox="0 0 24 24"><path d="M12 20.500S3.500 15.600 3.500 9.400A4.700 4.700 0 0 1 12 6.700a4.700 4.700 0 0 1 8.500 2.700c0 6.200-8.500 11.100-8.500 11.100Z" fill="var(--cheio,none)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-casa" viewBox="0 0 24 24"><path d="M4 20V10.500L12 4l8 6.500V20h-6v-6h-4v6z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-chave" viewBox="0 0 24 24"><path d="M11.500 12.500 20 4m-3 3 3 3m-6 0 2 2M12.500 15.500a4.500 4.500 0 1 1-9 0 4.500 4.500 0 0 1 9 0Z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-placa" viewBox="0 0 24 24"><path d="M6 21V3m0 3h13v9H6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+</svg>
+
+<p class="aviso">Protótipo para aprovação. Mostra 41 dos 268 imóveis do site atual.</p>
+
+<header class="topo">
+  <a class="logo" href="#/" aria-label="Imobiliária Caxias, página inicial"><svg><use href="#marca"/></svg><span>Imobiliária <b>Caxias</b></span></a>
+  <nav aria-label="Principal">
+    <a href="#/imoveis?f=venda">Comprar</a>
+    <a href="#/imoveis?f=locacao">Alugar</a>
+    <a href="#/anunciar">Anunciar imóvel</a>
+    <a href="#/financiamento">Financiamento</a>
+  </nav>
+  <a class="fav-topo" href="#/favoritos" aria-label="Imóveis salvos"><svg><use href="#i-cor"/></svg><span id="n-fav">0</span></a>
+  <a class="tel" href="tel:+5554996997287">(54) 99699-7287</a>
+  <a class="bt zap" data-zap="Olá! Vim pelo site e gostaria de ajuda para encontrar um imóvel." href="#"><svg><use href="#i-zap"/></svg>WhatsApp</a>
+</header>
+
+<main>
+<div id="v-home">
+
+  <section class="hero">
+    <form id="frase" class="hero-txt">
+      <h1>
+        <span>Quero <select id="h-f" aria-label="Comprar ou alugar"><option value="venda">comprar</option><option value="locacao">alugar</option></select></span>
+        <span><select id="h-g" aria-label="Tipo de imóvel"><option value="apartamento">um apartamento</option><option value="casa">uma casa</option><option value="terreno">um terreno</option><option value="comercial">um ponto comercial</option><option value="">qualquer imóvel</option></select></span>
+        <span>em <select id="h-b" aria-label="Bairro"></select></span>
+        <span>até <select id="h-max" aria-label="Valor máximo"></select></span>
+      </h1>
+      <div class="hero-acoes">
+        <button class="bt branco" id="h-ir">Ver imóveis</button>
+        <label class="cod">ou digite o código <input id="h-cod" inputmode="numeric" maxlength="4" placeholder="1004"></label>
+      </div>
+      <p id="h-erro" class="erro" role="status"></p>
+    </form>
+    <svg class="cena" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <g id="arau"><path d="M-3 0 -2-128H2L3 0Z"/><path d="M-46-126Q-24-108 0-108T46-126Q34-138 0-134-34-138-46-126Z"/><path d="M-36-142Q-18-127 0-127T36-142Q26-152 0-149-26-152-36-142Z"/><path d="M-23-157Q-12-144 0-144T23-157Q14-166 0-166T-23-157Z"/><path d="M-24-92Q-14-84 0-86V-78Q-16-78-24-92ZM26-84Q14-74 0-76V-68Q18-70 26-84Z"/></g>
+        <g id="jan"><path d="M0 0h20v26H0z"/><path d="M9 0h2v26H9zM0 12h20v2H0z" fill="#b5161e"/></g>
+      </defs>
+      <path fill="#a9141c" d="M0 190Q140 96 300 150T610 120 900 150 1180 96 1440 160V400H0Z"/>
+      <path fill="#93101a" d="M0 262Q190 176 400 228T800 196 1150 232 1440 190V400H0Z"/>
+      <g fill="#7c0c15"><use href="#arau" transform="translate(120 268) scale(.8)"/><use href="#arau" transform="translate(196 262) scale(.6)"/><use href="#arau" transform="translate(690 250) scale(.72)"/><use href="#arau" transform="translate(1032 262) scale(.95)"/><use href="#arau" transform="translate(1108 262) scale(.66)"/><use href="#arau" transform="translate(1376 246) scale(.8)"/></g>
+      <path fill="#7c0c15" d="M0 318Q240 250 520 292T1010 270 1440 300V400H0Z"/>
+      <!-- prédio -->
+      <path fill="#fff" d="M1180 400V120h104v280z"/><path fill="#e9d3d3" d="M1284 120h44v280h-44z"/><path fill="#1c1416" d="M1172 108h164v14h-164zM1230 84h40v24h-40z"/>
+      <g fill="#1c1416"><path d="M1198 146h24v26h-24zM1240 146h24v26h-24zM1198 194h24v26h-24zM1240 194h24v26h-24zM1198 242h24v26h-24zM1240 242h24v26h-24zM1198 290h24v26h-24zM1240 290h24v26h-24zM1298 146h16v26h-16zM1298 194h16v26h-16zM1298 242h16v26h-16zM1298 290h16v26h-16z"/></g>
+      <!-- sobrado -->
+      <path fill="#1c1416" d="M898 400V226l78-70 78 70v174z"/><path fill="#36282b" d="M1054 226h84v174h-84z"/><path fill="#fff" d="M884 232l92-84 92 84-9 10-83-75-83 75zM976 148h86l92 84h-86z"/><g fill="#ffd9a0"><use href="#jan" transform="translate(938 252) scale(1.300)"/><use href="#jan" transform="translate(988 252) scale(1.300)"/><use href="#jan" transform="translate(1084 262) scale(1.200)"/></g><path fill="#b5161e" d="M960 330h34v70h-34z"/>
+      <!-- casa de madeira -->
+      <path fill="#fff" d="M560 400V286l86-66 86 66v114z"/><path fill="#e9d3d3" d="M732 286h120v114H732z"/><path fill="#1c1416" d="m544 294 102-80 102 80-9 11-93-72-93 72zM646 214h132l92 80H748z"/>
+      <path d="M582 290v110M604 274v126M626 257v143M668 257v143M690 274v126M712 290v110" stroke="#e9d3d3" stroke-width="3"/><path fill="#b5161e" d="M600 312h36v36h-36zM660 312h36v36h-36z"/><path fill="#1c1416" d="M616 312h4v36h-4zM676 312h4v36h-4zM764 318h32v82h-32z"/><path fill="#b5161e" d="M812 324h26v30h-26z"/>
+      <g fill="#4f070d"><use href="#arau" transform="translate(476 404) scale(1.500)"/><use href="#arau" transform="translate(1410 404) scale(1.700)"/></g>
+      <path fill="#1c1416" d="M0 372Q360 344 720 372T1440 366V400H0Z"/>
+    </svg>
+  </section>
+
+  <section class="faixa">
+    <div class="cab"><h2>Destaques à venda</h2><a href="#/imoveis?f=venda">Ver todos à venda</a></div>
+    <div class="grade" id="destaques"></div>
+  </section>
+
+  <section class="faixa cinza" id="sec-bairros">
+    <div class="cab"><h2>Procure pelo bairro</h2><p>268 imóveis em 74 bairros. Estes são os que têm mais opções hoje.</p></div>
+    <div class="bairros" id="bairros"></div>
+  </section>
+
+  <section class="faixa" id="sec-financiamento">
+    <div class="dois">
+      <div>
+        <h2>Veja se a parcela cabe no seu mês</h2>
+        <p>Somos correspondentes da Caixa Econômica Federal. Você simula aqui, manda pelo WhatsApp e nossa equipe analisa seu perfil e cuida da papelada, sem fila de banco.</p>
+        <ul class="lista">
+          <li>Análise do seu perfil de crédito</li>
+          <li>Escolha da linha adequada à sua renda</li>
+          <li>Acompanhamento da simulação até a aprovação do crédito</li>
+        </ul>
+      </div>
+      <div id="sim-home"></div>
+    </div>
+  </section>
+
+  <section class="faixa preta" id="sec-anunciar">
+    <div class="dois">
+      <div>
+        <h2>Quer vender ou alugar o seu imóvel?</h2>
+        <p>Cuidamos da avaliação de mercado, da divulgação e da parte jurídica, até a entrega das chaves. Conte o básico e a conversa já começa no WhatsApp.</p>
+      </div>
+      <form id="anunciar" class="form">
+        <fieldset><legend>Você quer</legend>
+          <label class="op"><input type="radio" name="a-q" value="vender" checked><span>Vender</span></label>
+          <label class="op"><input type="radio" name="a-q" value="alugar"><span>Alugar</span></label>
+        </fieldset>
+        <label>Tipo do imóvel<select id="a-t"><option>Apartamento</option><option>Casa ou sobrado</option><option>Terreno</option><option>Imóvel comercial</option><option>Chácara</option></select></label>
+        <label>Bairro<input id="a-b" required autocomplete="address-level3"></label>
+        <label class="largo">Seu nome<input id="a-n" required autocomplete="name"></label>
+        <button class="bt zap"><svg><use href="#i-zap"/></svg>Pedir avaliação pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="faixa">
+    <div class="dois visita">
+      <div>
+        <h2>Passe para conversar</h2>
+        <p>Rua Emílio Fonini, 358, bairro Cinquentenário, Caxias do Sul.</p>
+        <a class="bt linha" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Emilio+Fonini+358+Cinquentenario+Caxias+do+Sul+RS">Abrir no mapa</a>
+      </div>
+      <dl>
+        <div><dt>Segunda a sexta</dt><dd>9h às 18h</dd></div>
+        <div><dt>Sábado</dt><dd>9h às 15h</dd></div>
+        <div><dt>Telefone e WhatsApp</dt><dd><a href="tel:+5554996997287">(54) 99699-7287</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</div>
+
+<div id="v-lista" class="faixa" hidden>
+  <h1 id="l-tit"></h1>
+  <form id="filtros" class="filtros" aria-label="Filtros">
+    <label>Quero<select id="f-f"><option value="venda">Comprar</option><option value="locacao">Alugar</option></select></label>
+    <label>Tipo<select id="f-g"><option value="">Todos</option><option value="apartamento">Apartamento</option><option value="casa">Casa e sobrado</option><option value="terreno">Terreno</option><option value="comercial">Comercial</option></select></label>
+    <label>Local<select id="f-b"></select></label>
+    <label>Até<select id="f-max"></select></label>
+    <label>Dormitórios<select id="f-d"><option value="">Tanto faz</option><option value="1">1 ou mais</option><option value="2">2 ou mais</option><option value="3">3 ou mais</option></select></label>
+    <label>Ordem<select id="f-o"><option value="">Destaques</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option></select></label>
+  </form>
+  <p id="l-n" role="status"></p>
+  <div class="grade" id="lista"></div>
+  <div id="l-aviso"></div>
+</div>
+
+<article id="v-imovel" class="faixa" hidden></article>
+</main>
+
+<footer class="rodape">
+  <div>
+    <span class="logo"><svg><use href="#marca"/></svg><span>Imobiliária <b>Caxias</b></span></span>
+    <p>CRECI 83465F<br>Rua Emílio Fonini, 358, Cinquentenário<br>Caxias do Sul, RS, 95012-617</p>
+  </div>
+  <p><a href="#/imoveis?f=venda">Comprar</a><a href="#/imoveis?f=locacao">Alugar</a><a href="#/anunciar">Anunciar imóvel</a><a href="#/financiamento">Financiamento</a></p>
+  <p><a href="tel:+5554996997287">(54) 99699-7287</a><a href="mailto:contato@imobiliariacaxias.com.br">contato@imobiliariacaxias.com.br</a><a href="https://www.imobiliariacaxias.com.br/politica-de-privacidade">Política de privacidade</a></p>
+</footer>
+
+<nav class="barra" id="barra" aria-label="Atalhos">
+  <a href="#/imoveis?f=venda"><svg><use href="#i-casa"/></svg>Comprar</a>
+  <a href="#/imoveis?f=locacao"><svg><use href="#i-chave"/></svg>Alugar</a>
+  <a href="#/anunciar"><svg><use href="#i-placa"/></svg>Anunciar</a>
+  <a class="zap" data-zap="Olá! Vim pelo site e gostaria de ajuda para encontrar um imóvel." href="#"><svg><use href="#i-zap"/></svg>WhatsApp</a>
+</nav>
+
+<script src="../dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

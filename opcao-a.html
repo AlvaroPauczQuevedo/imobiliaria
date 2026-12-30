@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Imobiliária Caxias, opção A</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="a.css">
+</head>
+<body data-op="a">
+<header class="topo">
+  <a class="logo" href="#/"><span data-ico="marca" class="so-ico"></span><span>Imobiliária <b>Caxias</b></span></a>
+  <nav aria-label="Principal"><a href="#/imoveis?f=venda">Comprar</a><a href="#/imoveis?f=locacao">Alugar</a><a href="#/anunciar">Anunciar</a><a href="#/financiamento">Financiar</a></nav>
+  <a class="salvos" href="#/favoritos" data-ico="i-cor"><span>Salvos (<span class="n-fav">0</span>)</span></a>
+  <a class="bt" data-zap href="#">WhatsApp</a>
+</header>
+<main>
+<div id="v-home">
+  <section class="abre">
+    <div class="abre-txt">
+      <h1>Encontre seu imóvel em Caxias do Sul</h1>
+      <p>Escolha, chame no WhatsApp e marque a visita. São 268 imóveis à venda e para alugar.</p>
+    </div>
+    <a class="abre-foto" href="#/imovel/1006"><img src="fotos/1006.jpg" alt="Prédio no bairro Panazzolo"><span>Apartamento no Panazzolo, R$ 385.000</span></a>
+    <div class="abre-busca"><form data-busca class="busca"></form><form data-codigo class="codigo"></form></div>
+  </section>
+
+  <section class="faixa">
+    <div class="cab"><h2>Imóveis em destaque</h2><a href="#/imoveis?f=venda">Ver todos à venda</a></div>
+    <div class="grade revista" data-cards="1004,1019,1350,1129,1007,1018"></div>
+  </section>
+
+  <section class="faixa clara">
+    <div class="cab"><h2>Escolha pelo bairro</h2></div>
+    <div class="bairros" data-bairros></div>
+  </section>
+
+  <section class="faixa" id="sec-financiamento">
+    <div class="dois">
+      <div><h2>Financie pela Caixa, sem fila de banco</h2><p>Somos correspondentes da Caixa Econômica Federal. Faça a conta aqui e envie pelo WhatsApp. Nossa equipe analisa seu perfil e cuida da papelada até a aprovação do crédito.</p></div>
+      <div id="sim-home"></div>
+    </div>
+  </section>
+
+  <section class="faixa clara" id="sec-anunciar">
+    <div class="dois">
+      <div><h2>Venda ou alugue seu imóvel conosco</h2><p>Cuidamos da avaliação de mercado, da divulgação e da parte jurídica, até a entrega das chaves.</p></div>
+      <form id="anunciar" class="form"></form>
+    </div>
+  </section>
+</div>
+<div id="v-lista" class="faixa" hidden><form data-busca data-dorm class="busca"></form></div>
+<article id="v-imovel" class="faixa" hidden></article>
+</main>
+<footer class="rodape"></footer>
+<script src="dados.js"></script><script src="nucleo.js"></script>
+</body>
+</html>

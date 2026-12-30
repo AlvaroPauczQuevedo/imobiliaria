@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Imobiliária Caxias, opção C</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="c.css">
+</head>
+<body data-op="c">
+<header class="topo">
+  <div class="linha1">
+    <a class="logo" href="#/"><span data-ico="marca" class="so-ico"></span><span>Imobiliária <b>Caxias</b></span></a>
+    <nav aria-label="Principal"><a href="#/anunciar">Anunciar imóvel</a><a href="#/financiamento">Financiamento</a></nav>
+    <a class="salvos" href="#/favoritos" data-ico="i-cor"><span>Salvos (<span class="n-fav">0</span>)</span></a>
+    <a class="bt" data-zap href="#">WhatsApp</a>
+  </div>
+  <form data-busca class="busca"></form>
+</header>
+<main>
+<div id="v-home">
+  <nav class="abas" aria-label="Categorias">
+    <a href="#/imoveis?f=venda&g=apartamento" data-ico="i-predio">Apartamentos</a>
+    <a href="#/imoveis?f=venda&g=casa" data-ico="i-casa">Casas</a>
+    <a href="#/imoveis?f=venda&g=terreno" data-ico="i-terreno">Terrenos</a>
+    <a href="#/imoveis?f=locacao&g=comercial" data-ico="i-loja">Comercial</a>
+    <a href="#/imoveis?f=locacao" data-ico="i-chave">Para alugar</a>
+  </nav>
+  <section class="faixa inicio">
+    <div class="cab"><h1>Destaques em Caxias do Sul</h1><a href="#/imoveis?f=venda">Ver todos à venda</a></div>
+    <div class="grade" data-cards="1004,1018,1350,1006,1007,1019,1316,1129"></div>
+    <form data-codigo class="codigo"></form>
+  </section>
+  <section class="faixa inicio">
+    <div class="cab"><h2>Bairros com mais imóveis</h2></div>
+    <div class="bairros" data-bairros></div>
+  </section>
+  <section class="faixa inicio" id="sec-financiamento">
+    <div class="dois bloco">
+      <div><h2>Quanto fica a parcela?</h2><p>Somos correspondentes da Caixa Econômica Federal. Nossa equipe analisa seu perfil e cuida da papelada até a aprovação do crédito, sem fila de banco.</p></div>
+      <div id="sim-home"></div>
+    </div>
+  </section>
+  <section class="faixa inicio" id="sec-anunciar">
+    <div class="dois bloco">
+      <div><h2>Venda ou alugue seu imóvel</h2><p>Cuidamos da avaliação de mercado, da divulgação e da parte jurídica, até a entrega das chaves.</p></div>
+      <form id="anunciar" class="form"></form>
+    </div>
+  </section>
+</div>
+<div id="v-lista" class="faixa inicio" hidden></div>
+<article id="v-imovel" class="faixa inicio" hidden></article>
+</main>
+<footer class="rodape"></footer>
+<script src="dados.js"></script><script src="nucleo.js"></script>
+</body>
+</html>
