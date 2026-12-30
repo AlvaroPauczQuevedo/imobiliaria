@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Imobiliária Caxias, opção B</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="b.css">
+</head>
+<body data-op="b">
+<div class="casca">
+  <aside class="lateral">
+    <a class="logo" href="#/"><span data-ico="marca" class="so-ico"></span><span>Imobiliária <b>Caxias</b></span></a>
+    <div class="lat-busca">
+      <h2>O que você procura?</h2>
+      <form data-busca data-dorm class="busca"></form>
+      <form data-codigo class="codigo"></form>
+    </div>
+    <p class="lat-pe">Segunda a sexta, 9h às 18h<br>Sábado, 9h às 15h<br><a href="tel:+5554996997287">(54) 99699-7287</a></p>
+  </aside>
+  <div class="conteudo">
+    <header class="topo">
+      <nav aria-label="Principal"><a href="#/imoveis?f=venda">Comprar</a><a href="#/imoveis?f=locacao">Alugar</a><a href="#/anunciar">Anunciar imóvel</a><a href="#/financiamento">Financiamento</a></nav>
+      <a class="salvos" href="#/favoritos" data-ico="i-cor"><span>Salvos (<span class="n-fav">0</span>)</span></a>
+      <a class="bt" data-zap href="#">WhatsApp</a>
+    </header>
+    <main>
+    <div id="v-home">
+      <section class="faixa">
+        <div class="cab"><h1>Imóveis em destaque</h1><a href="#/imoveis?f=venda">Ver todos à venda</a></div>
+        <div class="grade" data-cards="1006,1004,1018,1350,1019,1007"></div>
+      </section>
+      <section class="faixa clara">
+        <div class="cab"><h2>Bairros com mais opções</h2></div>
+        <div class="bairros" data-bairros></div>
+      </section>
+      <section class="faixa" id="sec-financiamento">
+        <div class="dois">
+          <div><h2>Simule seu financiamento</h2><p>Somos correspondentes da Caixa Econômica Federal. Nossa equipe analisa seu perfil e cuida da papelada até a aprovação do crédito, sem fila de banco.</p></div>
+          <div id="sim-home"></div>
+        </div>
+      </section>
+      <section class="faixa vinho" id="sec-anunciar">
+        <div class="dois">
+          <div><h2>Quer vender ou alugar seu imóvel?</h2><p>Cuidamos da avaliação de mercado, da divulgação e da parte jurídica, até a entrega das chaves.</p></div>
+          <form id="anunciar" class="form"></form>
+        </div>
+      </section>
+    </div>
+    <div id="v-lista" class="faixa" hidden></div>
+    <article id="v-imovel" class="faixa" hidden></article>
+    </main>
+    <footer class="rodape"></footer>
+  </div>
+</div>
+<script src="dados.js"></script><script src="nucleo.js"></script>
+</body>
+</html>

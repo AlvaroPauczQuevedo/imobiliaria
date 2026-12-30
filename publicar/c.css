@@ -1,0 +1,49 @@
+/* Opção C, Prática: busca fixa no topo e imóveis logo na abertura, como nos aplicativos. */
+@font-face{font-family:Figtree;src:url(fontes/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{--tit:Figtree,"Segoe UI",Arial,sans-serif;--corpo:var(--tit);--peso-tit:600;--raio:12px;--ac:#a3141c;--tx:#212429;--sub:#5b6068;--fio:#e1e3e6;--claro:#f5f6f7;--lado:max(4vw,18px);--larg:1400px}
+html{scroll-padding-top:176px}
+h1{font-size:clamp(25px,2.400vw,32px)}h2{font-size:clamp(24px,2.200vw,30px)}h1,h2{letter-spacing:-.015em}
+.inicio{padding-block:clamp(24px,2.600vw,38px)}
+
+.topo{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--fio);padding:12px var(--lado) 16px}
+.linha1{display:flex;align-items:center;gap:clamp(14px,2vw,30px);max-width:1400px;margin:0 auto 12px}
+.logo{font-weight:500;margin-right:auto}.logo b{font-weight:700}.so-ico{display:flex}
+.linha1 nav{display:flex;gap:clamp(14px,2vw,30px)}.linha1 nav a,.salvos{padding:10px 0;font-weight:600;font-size:16px;white-space:nowrap}
+.linha1 nav a:hover,.salvos:hover{color:var(--ac)}.salvos{display:inline-flex;align-items:center;gap:7px}
+.bt{border-radius:99px}.linha1 .bt{min-height:46px}
+
+.busca{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr)) auto;align-items:center;max-width:980px;margin:auto;padding:7px;border:1px solid #b9bdc3;border-radius:99px;box-shadow:0 3px 14px rgb(33 36 41/.09)}
+.busca .fin{background:var(--claro);border-radius:99px;padding:3px}.busca .fin span{min-height:44px;border-radius:99px;padding:0 18px}
+.busca .fin input:checked+span{background:var(--tx);color:#fff}
+.busca .campo{padding:0 16px;font-size:14px;line-height:1.3}.busca .campo+.campo{border-left:1px solid var(--fio)}
+.busca .campo select{height:27px;margin:0 0 0 -4px;padding:0;border:0;border-radius:4px;font-size:17px;font-weight:600;cursor:pointer}
+.busca .bt{min-height:50px;padding-inline:22px;white-space:nowrap}
+
+.abas{display:flex;justify-content:safe center;gap:10px;padding:22px var(--lado) 0;overflow-x:auto}
+.abas a{display:flex;align-items:center;gap:9px;min-height:48px;padding:0 20px;border:1px solid var(--fio);border-radius:99px;text-decoration:none;font-weight:600;font-size:16px;white-space:nowrap;flex:none}
+.abas a:hover{border-color:var(--tx);background:var(--claro)}.abas .ico{color:var(--ac)}
+
+.grade{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:30px 22px}
+.txt{padding-top:12px}.preco{order:-1;font-size:22px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.nome{font-weight:600}.card .onde::before{content:""}
+.zap-card{justify-content:center;margin-top:10px;border-radius:99px;background:var(--claro);font-size:16px}.zap-card .ico{color:#0f7a3d}.zap-card:hover{background:#0f7a3d;color:#fff}.zap-card:hover .ico{color:#fff}
+.coracao{box-shadow:0 1px 6px rgb(0 0 0/.16)}
+.inicio>.codigo{margin-top:34px}
+.bairros{display:flex;flex-wrap:wrap;gap:10px}
+.bairros a{display:flex;align-items:baseline;gap:9px;padding:11px 18px;border:1px solid var(--fio);border-radius:99px;text-decoration:none;font-weight:600;font-size:16px}
+.bairros small{color:var(--sub);font-weight:500;font-size:15px}.bairros a:hover{border-color:var(--tx);background:var(--claro)}
+.bloco{background:var(--claro);border-radius:20px;padding:clamp(22px,4vw,56px)}
+.painel{border:0;box-shadow:0 4px 26px rgb(33 36 41/.13);border-radius:18px;top:180px}
+.painel .bt,.sim .bt,.form .bt{border-radius:12px}
+
+@media(max-width:1080px){.busca .bt{width:50px;padding:0}.busca .bt span{display:none}}
+@media(max-width:700px){.linha1 .bt{display:none}.logo{font-size:20px}}
+@media(max-width:860px){
+  html{scroll-padding-top:20px}
+  .linha1 nav{display:none}.topo{position:static}
+  .busca{grid-template-columns:1fr 1fr;border-radius:18px;padding:12px;gap:10px 0}.busca .fin,.busca .bt{grid-column:1/-1}
+  .busca .campo:nth-of-type(3){grid-column:1/-1;border-left:0;border-top:1px solid var(--fio);padding-top:9px}.busca .campo{padding-inline:8px}
+  .busca .bt{width:auto}.busca .bt span{display:inline}
+  body[data-v=imovel] .busca,body[data-v=salvos] .busca,body[data-v=lista] .busca .bt{display:none}
+  .linha1{margin-bottom:10px}body[data-v=imovel] .linha1,body[data-v=salvos] .linha1{margin:0}
+}
